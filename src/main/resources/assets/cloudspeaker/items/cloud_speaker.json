@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "cloudspeaker:block/cloud_speaker_playing"
+  }
+}

@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "cloudspeaker",
+	"version": "${version}",
+	"name": "云音响 (Cloud Speaker)",
+	"description": "Minecraft 26.4.1 Fabric 内置网易云音乐音响模组：提供 3D 空间音响方块与随身便携音响，支持粘贴网易云单曲/歌单/短链与直链 MP3/OGG 实时流式播放、OpenAL 3D 距离衰减、多人联机同步、红石控制，并预留个人 Cookie (MUSIC_U) 与自定义解析 API 支持。",
+	"authors": [
+		"ZER0"
+	],
+	"license": "MIT",
+	"icon": "assets/cloudspeaker/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.cloudspeaker.CloudSpeakerMod"
+		],
+		"client": [
+			"com.cloudspeaker.client.CloudSpeakerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

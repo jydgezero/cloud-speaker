@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "N": "minecraft:note_block",
+    "A": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    " I ",
+    "RNA",
+    " I "
+  ],
+  "result": {
+    "id": "cloudspeaker:portable_speaker"
+  }
+}

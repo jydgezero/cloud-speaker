@@ -1,0 +1,144 @@
+{
+  "parent": "cloudspeaker:block/cloud_speaker_idle",
+  "textures": {
+    "front": "cloudspeaker:block/speaker_front_playing"
+  },
+  "elements": [
+    {
+      "name": "foot_fl",
+      "from": [ 2.6, 0.0, 3.1 ],
+      "to": [ 4.4, 0.7, 4.9 ],
+      "faces": {
+        "north": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "south": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "down":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "foot_fr",
+      "from": [ 11.6, 0.0, 3.1 ],
+      "to": [ 13.4, 0.7, 4.9 ],
+      "faces": {
+        "north": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "south": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "down":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "foot_bl",
+      "from": [ 2.6, 0.0, 11.1 ],
+      "to": [ 4.4, 0.7, 12.9 ],
+      "faces": {
+        "north": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "south": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "down":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "foot_br",
+      "from": [ 11.6, 0.0, 11.1 ],
+      "to": [ 13.4, 0.7, 12.9 ],
+      "faces": {
+        "north": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "south": { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 8, 4, 12 ], "texture": "#metal" },
+        "down":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "cabinet_body",
+      "from": [ 2.0, 0.7, 2.8 ],
+      "to": [ 14.0, 15.2, 13.4 ],
+      "faces": {
+        "north": { "uv": [ 0, 0, 16, 16 ], "texture": "#front" },
+        "east":  { "uv": [ 0, 0, 16, 16 ], "texture": "#side" },
+        "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#back" },
+        "west":  { "uv": [ 0, 0, 16, 16 ], "texture": "#side" },
+        "up":    { "uv": [ 0, 0, 16, 16 ], "texture": "#top" },
+        "down":  { "uv": [ 0, 0, 16, 8 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "front_led_glow",
+      "from": [ 3.8, 13.55, 2.74 ],
+      "to": [ 12.2, 14.35, 2.81 ],
+      "light_emission": 14,
+      "faces": {
+        "north": { "uv": [ 2.5, 1.0, 13.5, 1.8 ], "texture": "#front" }
+      }
+    },
+    {
+      "name": "bottom_led_glow",
+      "from": [ 5.5, 1.35, 2.74 ],
+      "to": [ 10.5, 1.75, 2.81 ],
+      "light_emission": 12,
+      "faces": {
+        "north": { "uv": [ 5.0, 15.0, 11.0, 15.5 ], "texture": "#front" }
+      }
+    },
+    {
+      "name": "front_bezel_top",
+      "from": [ 1.85, 14.6, 2.45 ],
+      "to": [ 14.15, 15.35, 3.05 ],
+      "faces": {
+        "north": { "uv": [ 0, 0, 16, 4 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" },
+        "up":    { "uv": [ 0, 0, 16, 4 ], "texture": "#metal" },
+        "down":  { "uv": [ 0, 0, 16, 4 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "front_bezel_bottom",
+      "from": [ 1.85, 0.55, 2.45 ],
+      "to": [ 14.15, 1.3, 3.05 ],
+      "faces": {
+        "north": { "uv": [ 0, 0, 16, 4 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" },
+        "up":    { "uv": [ 0, 0, 16, 4 ], "texture": "#metal" },
+        "down":  { "uv": [ 0, 0, 16, 4 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "front_bezel_left",
+      "from": [ 1.85, 1.3, 2.45 ],
+      "to": [ 2.45, 14.6, 3.05 ],
+      "faces": {
+        "north": { "uv": [ 0, 0, 4, 8 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 0, 4, 8 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 0, 4, 8 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "front_bezel_right",
+      "from": [ 13.55, 1.3, 2.45 ],
+      "to": [ 14.15, 14.6, 3.05 ],
+      "faces": {
+        "north": { "uv": [ 0, 0, 4, 8 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 0, 4, 8 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 0, 4, 8 ], "texture": "#metal" }
+      }
+    },
+    {
+      "name": "top_control_cap",
+      "from": [ 3.6, 15.2, 4.1 ],
+      "to": [ 12.4, 15.5, 6.8 ],
+      "light_emission": 6,
+      "faces": {
+        "north": { "uv": [ 0, 12, 16, 16 ], "texture": "#metal" },
+        "east":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" },
+        "south": { "uv": [ 0, 0, 16, 4 ], "texture": "#metal" },
+        "west":  { "uv": [ 0, 0, 4, 4 ], "texture": "#metal" },
+        "up":    { "uv": [ 2, 2, 14, 6 ], "texture": "#top" }
+      }
+    }
+  ]
+}

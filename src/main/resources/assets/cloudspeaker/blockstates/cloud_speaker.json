@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "facing=north,playing=false": { "model": "cloudspeaker:block/cloud_speaker_idle" },
+    "facing=east,playing=false":  { "model": "cloudspeaker:block/cloud_speaker_idle", "y": 90 },
+    "facing=south,playing=false": { "model": "cloudspeaker:block/cloud_speaker_idle", "y": 180 },
+    "facing=west,playing=false":  { "model": "cloudspeaker:block/cloud_speaker_idle", "y": 270 },
+
+    "facing=north,playing=true":  { "model": "cloudspeaker:block/cloud_speaker_playing" },
+    "facing=east,playing=true":   { "model": "cloudspeaker:block/cloud_speaker_playing", "y": 90 },
+    "facing=south,playing=true":  { "model": "cloudspeaker:block/cloud_speaker_playing", "y": 180 },
+    "facing=west,playing=true":   { "model": "cloudspeaker:block/cloud_speaker_playing", "y": 270 }
+  }
+}

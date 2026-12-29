@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "P": "#minecraft:planks",
+    "N": "minecraft:note_block",
+    "C": "minecraft:copper_ingot"
+  },
+  "pattern": [
+    "IRI",
+    "PNP",
+    "PCP"
+  ],
+  "result": {
+    "id": "cloudspeaker:cloud_speaker"
+  }
+}
