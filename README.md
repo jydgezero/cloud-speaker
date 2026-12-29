@@ -2,6 +2,10 @@
 
 为 **Minecraft Java Edition 26.4.1 (Fabric)** 打造的内置网易云音乐音响模组，提供 **3D 空间音响方块** 与 **随身便携音响**，无需安装 FFmpeg 或外部播放器，直接粘贴网易云音乐链接即可在游戏中实时流式播放。
 
+## 一键下载
+
+- **[点击下载 cloud-speaker-1.0.0+26.4.1.jar（~286 KB，Minecraft 26.4.1 Fabric，已内嵌 MP3 解码器）](./releases/cloud-speaker-1.0.0%2B26.4.1.jar?raw=true)**
+
 ## 核心特性
 
 ### 1. 3D 空间音响方块 (`cloudspeaker:cloud_speaker`)
